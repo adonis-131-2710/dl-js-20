@@ -1,0 +1,99 @@
+:root {
+    --border-color: rgb(0, 44, 106);
+    --fill-color: rgb(52, 200, 216);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: rgb(108, 164, 210);
+    color: hwb(0 100% 0%);
+    font-family: "verdana";
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.container {
+    width: 90%;
+    margin: 50px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.title {
+    font-size: 23px;
+    font-weight: 700;
+    text-align: center;
+}
+.text {
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+}
+#liters {
+    font-weight: bold;
+    font-size: 25px;
+}
+.cup {
+    background-color: rgb(255, 255, 255);
+    border: 3px solid var(--border-color);
+    color: var(--border-color);
+    border-radius: 0 0 40px 40px;
+    height: 330px;
+    width: 180px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; 
+}
+
+.cup-small {
+    height: 95px;
+    width: 70px;
+    border-radius: 0 0 15px 15px;
+    background-color: rgba(255, 255, 255, 0.9);
+    cursor: pointer;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.cup-small.full {
+    background-color: var(--fill-color);
+    color: rgb(255, 255, 255);
+}
+
+.percentage {
+    background-color: var(--fill-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 25px;
+    height: 0; 
+    transition: 0.3s ease;
+}
+
+.remained {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    transition: 0.3s ease;
+}
+
+.cups {
+    display: flex;
+    flex-wrap: wrap;
+    width: 80%;
+    max-width: 320px;
+    justify-content: center;
+    gap: 10px;
+}
